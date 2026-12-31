@@ -1,0 +1,103 @@
+{
+  "width": 1600,
+  "height": 600,
+  "floorY": 75,
+  "lounge": {
+    "xMin": 70,
+    "xMax": 92,
+    "yMin": 56,
+    "yMax": 78
+  },
+  "desks": [
+    {
+      "agent": "Adam",
+      "index": 0,
+      "x": 8,
+      "y": 56
+    },
+    {
+      "agent": "Omar",
+      "index": 1,
+      "x": 15.71,
+      "y": 56
+    },
+    {
+      "agent": "Sarah",
+      "index": 2,
+      "x": 23.43,
+      "y": 56
+    },
+    {
+      "agent": "Karim",
+      "index": 3,
+      "x": 31.14,
+      "y": 56
+    },
+    {
+      "agent": "Mazen",
+      "index": 4,
+      "x": 38.86,
+      "y": 56
+    },
+    {
+      "agent": "Ziad",
+      "index": 5,
+      "x": 46.57,
+      "y": 56
+    },
+    {
+      "agent": "Laila",
+      "index": 6,
+      "x": 54.29,
+      "y": 56
+    },
+    {
+      "agent": "Mariam",
+      "index": 7,
+      "x": 62,
+      "y": 56
+    },
+    {
+      "agent": "Youssef",
+      "index": 8,
+      "x": 8,
+      "y": 75
+    },
+    {
+      "agent": "Nour",
+      "index": 9,
+      "x": 17,
+      "y": 75
+    },
+    {
+      "agent": "Timoor",
+      "index": 10,
+      "x": 26,
+      "y": 75
+    },
+    {
+      "agent": "Rami",
+      "index": 11,
+      "x": 35,
+      "y": 75
+    },
+    {
+      "agent": "Fady",
+      "index": 12,
+      "x": 44,
+      "y": 75
+    },
+    {
+      "agent": "Gad",
+      "index": 13,
+      "x": 53,
+      "y": 75
+    },
+    {
+      "agent": "Hana",
+      "index": 14,
+      "x": 62,
+      "y": 75
+    }
+  ]
+}

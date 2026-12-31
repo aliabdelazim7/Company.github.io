@@ -1,95 +1,19 @@
-<!doctype html><html lang="ar" dir="rtl"><meta charset="utf-8"><meta name="robots" content="noindex,nofollow">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>المكتب الافتراضي — الوكالة</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&family=JetBrains+Mono:wght@400;500&display=swap">
-<style>
-:root{color-scheme:dark;
- --bg:#04060c;--panel:#0a0f1c;--panel2:#0f1628;--line:#1b2a44;
- --text:#e6f1ff;--muted:#8aa0bf;--faint:#55688a;
- --cyan:#00e5ff;--cyan-bg:rgba(0,229,255,.10);
- --orange:#ff9a3c;--orange-bg:rgba(255,154,60,.12);
- --ok:#2ee59d;--bad:#ff5c6c;--bad-bg:rgba(255,92,108,.1);
- --mono:"JetBrains Mono",ui-monospace,Consolas,monospace;--body:"Cairo",system-ui,sans-serif}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--text);font-family:var(--body);font-size:14.5px;line-height:1.6;padding:0 16px 60px;
- background-image:linear-gradient(rgba(0,229,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(0,229,255,.05) 1px,transparent 1px),
- radial-gradient(ellipse at 50% -10%,rgba(0,229,255,.16),transparent 60%);background-size:44px 44px,44px 44px,100% 100%;background-attachment:fixed}
-.wrap{max-width:1180px;margin:0 auto;padding-top:18px}
-header{display:flex;flex-wrap:wrap;gap:12px;align-items:center;padding:10px 0 16px;border-bottom:1px solid var(--line)}
-h1{font-size:20px;margin:0;letter-spacing:.02em}
-.pill{font-family:var(--mono);font-size:12px;padding:3px 10px;border-radius:999px;border:1px solid var(--line);color:var(--muted)}
-.pill.stop{background:var(--bad-bg);color:var(--bad);border-color:rgba(255,92,108,.5)}
-.pill.go{background:rgba(46,229,157,.12);color:var(--ok);border-color:rgba(46,229,157,.5)}
-a.back{margin-inline-start:auto;color:var(--cyan);text-decoration:none;font-size:13px}
-h2{font-size:13px;color:var(--cyan);margin:0 0 10px;font-weight:800;letter-spacing:.03em}
-.hero{margin-top:16px;border-radius:16px;overflow:hidden;border:1px solid rgba(0,229,255,.35);position:relative;max-height:260px}
-.hero img{width:100%;display:block;object-fit:cover;max-height:260px}
-#office{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:18px}
-.office{border:1px solid rgba(0,229,255,.35);border-radius:14px;padding:14px;background:linear-gradient(180deg,rgba(0,229,255,.06),transparent 70%);position:relative;min-height:150px}
-.office::after{content:"";position:absolute;left:14px;right:14px;bottom:40px;border-top:1px dashed rgba(0,229,255,.3)}
-.desks{display:flex;flex-wrap:wrap;gap:10px;min-height:76px;align-items:flex-end}
-.desk{width:74px;text-align:center;font-size:11px;color:var(--muted);animation:walkin .5s ease both}
-@keyframes walkin{from{transform:translateX(18px);opacity:0}to{transform:translateX(0);opacity:1}}
-.desk .dot{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;font-size:12px;font-weight:800;color:#001318;box-shadow:0 0 10px currentColor}
-.desk .ava{width:36px;height:36px;border-radius:50%;object-fit:cover;object-position:center 20%;box-shadow:0 0 0 2px currentColor,0 0 10px currentColor;background:#04060c}
-.desk .scr{height:20px;width:42px;margin:4px auto 3px;border-radius:3px;border:2px solid currentColor;box-shadow:0 0 9px currentColor;opacity:.9}
-.desk.idle .scr,.desk.idle .dot,.desk.idle .ava{opacity:.4;box-shadow:none}
-.desk.disabled{opacity:.3}
-.desk .nm{display:block;color:var(--text);font-weight:600}
-.desk .st{display:block;font-size:10px}
-.loungebox{margin-top:10px;border:1px dashed rgba(255,154,60,.5);border-radius:10px;padding:8px;font-size:11px;color:var(--orange)}
-.loungebox b{display:block;color:var(--orange);font-size:11px;margin-bottom:4px}
-.lrow{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
-.lperson{display:flex;align-items:center;gap:5px;background:rgba(255,154,60,.08);border-radius:999px;padding:3px 8px 3px 3px}
-.lperson .ava{width:22px;height:22px;border-radius:50%;object-fit:cover;object-position:center 20%;opacity:.8}
-.lperson .dot{width:22px;height:22px;font-size:10px}
-.lperson span{color:var(--muted);font-size:11px}
-.meeting{margin-top:18px;border:1px solid var(--line);border-radius:14px;padding:14px;background:var(--panel)}
-table{width:100%;border-collapse:collapse;font-size:13px}td,th{padding:6px 4px;border-bottom:1px solid var(--line);text-align:right}
-th{color:var(--muted);font-weight:600;font-size:12px}
-.events{margin-top:14px;border:1px solid var(--line);border-radius:14px;padding:14px;background:var(--panel);font-family:var(--mono);font-size:12px;color:var(--muted)}
-.credit{margin-top:18px;font-size:11px;color:var(--faint)}
-.credit a{color:var(--faint)}
-</style>
-<div class="wrap">
-<header><h1>🏢 المكتب الافتراضي — الوكالة</h1>
-<span class="pill stop" id="ks"></span><span class="pill" id="gen"></span>
-</header>
-<div class="hero"><img src="art/office-bg.png" alt="المكتب" loading="lazy"></div>
-<div id="office"></div>
-<div class="meeting"><h2>غرفة الاجتماعات — مهام قيد المراجعة أو محجوزة</h2><div id="meetbody"></div></div>
-<div class="events"><b style="color:var(--text)">آخر الأحداث الحقيقية</b><table id="evtable"></table></div>
-<p class="credit">أسلوب العرض مستوحى من
- <a href="https://github.com/ismaeilothman/ai-office-kit" target="_blank" rel="noopener">AI Office Kit</a> (MIT) بواسطة Ismaeil Othman —
- صور الموظفين والمكتب اتولدت بـChatGPT (بروبمتات الكيت، من علي) — البيانات والمنطق هنا بالكامل من محرك الوكالة المحلي، مفيش أي بيانات أو نشاط مختلق.</p>
-</div>
-<script>const D={"generated": "2026-12-31T10:51:01+00:00", "kill_switch": "STOP", "departments": [{"name": "مكتب الرئيس", "col": 1, "row": 1, "staff": [{"agent": "Adam", "name_ar": "آدم", "status": "متاح", "status_key": "idle", "place": "lounge", "model": "opus", "color": "#00e5ff", "portrait": "art/adam-portrait.png"}]}, {"name": "إدارة الوسائط", "col": 3, "row": 1, "staff": [{"agent": "Omar", "name_ar": "عمر", "status": "متاح", "status_key": "idle", "place": "lounge", "model": "haiku", "color": "#ff9a3c", "portrait": "art/omar-portrait.png"}, {"agent": "Mazen", "name_ar": "مازن", "status": "في الانتظار", "status_key": "queued", "place": "lounge", "model": "sonnet", "color": "#2ee59d", "portrait": "art/mazen-portrait.png"}, {"agent": "Timoor", "name_ar": "تيمور", "status": "متاح", "status_key": "idle", "place": "lounge", "model": "sonnet", "color": "#ff5c9a", "portrait": "art/timoor-portrait.png"}, {"agent": "Rami", "name_ar": "رامي", "status": "متاح", "status_key": "idle", "place": "lounge", "model": "sonnet", "color": "#b18cff", "portrait": "art/rami-portrait.png"}, {"agent": "Gad", "name_ar": "جاد", "status": "معطّل", "status_key": "disabled", "place": "disabled", "model": null, "color": "#ffd84a", "portrait": "art/gad-portrait.png"}]}, {"name": "الاستراتيجية والبحث", "col": 5, "row": 1, "staff": [{"agent": "Youssef", "name_ar": "يوسف", "status": "متاح", "status_key": "idle", "place": "lounge", "model": "sonnet", "color": "#4aa3ff", "portrait": "art/youssef-portrait.png"}, {"agent": "Karim", "name_ar": "كريم", "status": "متاح", "status_key": "idle", "place": "lounge", "model": "sonnet", "color": "#ff6b4a", "portrait": "art/karim-portrait.png"}, {"agent": "Nour", "name_ar": "نور", "status": "متاح", "status_key": "idle", "place": "lounge", "model": "sonnet", "color": "#00e5ff", "portrait": "art/nour-portrait.png"}]}, {"name": "التحليلات", "col": 3, "row": 3, "staff": [{"agent": "Ziad", "name_ar": "زياد", "status": "متاح", "status_key": "idle", "place": "lounge", "model": "sonnet", "color": "#ff9a3c", "portrait": "art/ziad-portrait.png"}, {"agent": "Fady", "name_ar": "فادي", "status": "متاح", "status_key": "idle", "place": "lounge", "model": "sonnet", "color": "#2ee59d", "portrait": "art/fady-portrait.png"}]}, {"name": "عمليات العملاء", "col": 1, "row": 3, "staff": [{"agent": "Sarah", "name_ar": "سارة", "status": "بيشتغل", "status_key": "in_progress", "place": "desk", "model": "haiku", "color": "#ff5c9a", "portrait": "art/sarah-portrait.png"}, {"agent": "Hana", "name_ar": "هنا", "status": "معطّل", "status_key": "disabled", "place": "disabled", "model": null, "color": "#b18cff", "portrait": "art/hana-portrait.png"}]}, {"name": "التقارير والجودة", "col": 5, "row": 3, "staff": [{"agent": "Mariam", "name_ar": "مريم", "status": "متاح", "status_key": "idle", "place": "lounge", "model": "haiku", "color": "#ffd84a", "portrait": "art/mariam-portrait.png"}, {"agent": "Laila", "name_ar": "ليلى", "status": "متاح", "status_key": "idle", "place": "lounge", "model": "opus", "color": "#4aa3ff", "portrait": "art/laila-portrait.png"}]}, {"name": "غرفة الاجتماعات", "col": 3, "row": 5, "staff": []}], "meeting_room_tasks": [], "last_events": []};
-document.getElementById('ks').textContent='مفتاح الإيقاف: '+D.kill_switch;
-document.getElementById('ks').className='pill '+(D.kill_switch==='GO'?'go':'stop');
-document.getElementById('gen').textContent='آخر تحديث: '+D.generated+' (UTC)';
-const root=document.getElementById('office');
-for (const dept of D.departments){
-  const box=document.createElement('div'); box.className='office';
-  const atDesk = dept.staff.filter(p=>p.place==='desk'||p.place==='disabled');
-  const inLounge = dept.staff.filter(p=>p.place==='lounge'||p.place==='meeting');
-  let h = `<h2>${dept.name}</h2><div class="desks">`;
-  if (!atDesk.length) h += '<span style="color:var(--muted);font-size:11px">مفيش حد على مكتبه دلوقتي</span>';
-  const avatar = p => p.portrait
-    ? `<img class="ava" src="${p.portrait}" style="color:${p.color}" onerror="this.outerHTML='<span class=dot style=background:${p.color}>${p.name_ar[0]}</span>'">`
-    : `<span class="dot" style="background:${p.color}">${p.name_ar[0]}</span>`;
-  for (const p of atDesk){
-    h += `<div class="desk${p.place==='disabled'?' disabled':''}" title="${p.task||p.status}" style="color:${p.color}">
-      ${avatar(p)}<div class="scr"></div>
-      <span class="nm">${p.name_ar}</span><span class="st">${p.status}</span></div>`;
-  }
-  h += '</div>';
-  if (inLounge.length) h += `<div class="loungebox"><b>☕ 🛋️ اللاونج</b><div class="lrow">${inLounge.map(p=>`<div class="lperson">${avatar(p)}<span>${p.name_ar} (${p.status})</span></div>`).join('')}</div></div>`;
-  box.innerHTML=h; root.appendChild(box);
-}
-const mt=document.getElementById('meetbody');
-mt.innerHTML = D.meeting_room_tasks.length? '<table><tr><th>المهمة</th><th>العميل</th><th>المالك</th><th>الحالة</th></tr>'+
-  D.meeting_room_tasks.map(t=>`<tr><td>${t.title}</td><td>${t.client}</td><td>${t.owner||'—'}</td><td>${t.state}</td></tr>`).join('')+'</table>'
-  : '<p style="color:var(--muted);font-size:12px">مفيش مهام قيد المراجعة دلوقتي</p>';
-document.getElementById('evtable').innerHTML = D.last_events.slice().reverse().map(e=>`<tr><td>${(e.ts||'').slice(5,16)}</td><td>${e.event||''}${e.task?' · '+e.task:''}</td></tr>`).join('');
-</script></html>
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>المكتب الافتراضي — وكالة Media Buying</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <script type="module" crossorigin src="./assets/index-Dpn0rXxL.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BWzh9jyk.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
